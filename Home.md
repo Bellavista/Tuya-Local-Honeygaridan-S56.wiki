@@ -1,6 +1,8 @@
 Welcome to the Tuya-Local-Honeygaridan-S56 wiki!
+
 I have a connection from homeassitent-->app
-i'm working for App->homeassitant
+
+I'm working for App->homeassitant
 ***
 
 exsample "value": "DAABAQweAgENAAQBDR4DAQ4ABAEOHgYB"
