@@ -21,7 +21,7 @@ exsample Plan 6: 00001110 00011110 00000110 00000001 14:30 6 meal portion yes pl
 ***
 ![image](https://github.com/Bellavista/Tuya-Local-Honeygaridan-S56/assets/46230198/a68a3384-24cb-4a2b-bc07-900d9b95c448)
 
-`
+``
 template:
   - sensor:
       - name: gatti meal plan to app
@@ -71,4 +71,4 @@ template:
           {% endfor %}
           {{ ns.x | base64_encode }}
           {% endif %}
-`
+``
