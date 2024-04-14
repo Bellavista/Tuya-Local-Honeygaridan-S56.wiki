@@ -78,3 +78,4 @@ template:
           {% endif %}
 ```
 the sensor is sended to device whith node red, the flow is here
+![image](https://github.com/Bellavista/Tuya-Local-Honeygaridan-S56/assets/46230198/1700d141-86fe-4b3f-959f-d0edfccfb2b1)
