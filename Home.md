@@ -1,7 +1,7 @@
 Welcome to the Tuya-Local-Honeygaridan-S56 wiki!<br>
 I have a connection from homeassitent-->app-->homeassitent<br>
 I worked several months to get this, now is difficult resume quick, be patient!<br>
-I'm a beginner! You will probably find strange solutions, but it works!
+I'm a beginner! You will probably find strange solutions, but it works!....for me.
 
 COMNICATION HOMEASISTANT TO APP
 ***
