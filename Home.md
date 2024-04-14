@@ -19,7 +19,7 @@ Plan 6: 00001110 00011110 00000110 00000001 --> 14:30 6 meal portion yes planned
 ![image](https://github.com/Bellavista/Tuya-Local-Honeygaridan-S56/assets/46230198/3159d158-d04c-496b-a456-09e64d340b12)
 
 ***
-![image](https://github.com/Bellavista/Tuya-Local-Honeygaridan-S56/assets/46230198/a68a3384-24cb-4a2b-bc07-900d9b95c448)
+
 
 ***
 to do this i created for each timer 3 entity
@@ -77,5 +77,12 @@ template:
           {{ ns.x | base64_encode }}
           {% endif %}
 ```
-the sensor is sended to device whith node red, the flow is here
+the sensor is sended to device whith node red, the flow is here<br>
+![image](https://github.com/Bellavista/Tuya-Local-Honeygaridan-S56/assets/46230198/a68a3384-24cb-4a2b-bc07-900d9b95c448)
 ![image](https://github.com/Bellavista/Tuya-Local-Honeygaridan-S56/assets/46230198/1700d141-86fe-4b3f-959f-d0edfccfb2b1)
+
+
+COMNICATION APP TO HOMEASITANT
+.... 
+....
+.....
